@@ -1,0 +1,4 @@
+12/16/2026
+
+- I was able to get all of the json in the files to print out after they get parsed by serde. 
+- I also added a function that I will be using soon that takes in the dollars + cents that plaid gives me and I converted them to integers in just cents. This was they are easier to deal with. I also made tests in the bottom of that file to test that the dollars are being converted to cents correctly. 

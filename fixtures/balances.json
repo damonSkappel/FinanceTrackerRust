@@ -1,0 +1,273 @@
+{
+  "accounts": [
+    {
+      "account_id": "X7vvmDXDzwuyJrEyXVWesWRRPjo5RBF5ZdG58",
+      "apy": 0,
+      "balances": {
+        "available": 100,
+        "current": 110,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "holder_category": "personal",
+      "mask": "0000",
+      "name": "Plaid Checking",
+      "official_name": "Plaid Gold Standard 0% Interest Checking",
+      "subtype": "checking",
+      "type": "depository"
+    },
+    {
+      "account_id": "DbAAN9Z9xwiyvjry8XwkswkkWx78kNfzDvbzp",
+      "apy": 0.1,
+      "balances": {
+        "available": 200,
+        "current": 210,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "holder_category": "personal",
+      "mask": "1111",
+      "name": "Plaid Saving",
+      "official_name": "Plaid Silver Standard 0.1% Interest Saving",
+      "subtype": "savings",
+      "type": "depository"
+    },
+    {
+      "account_id": "8Mee58B8WRixkqyxmZ3jTL77kxoQ7rcx6wqx4",
+      "apy": 0.2,
+      "balances": {
+        "available": null,
+        "current": 1000,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "2222",
+      "name": "Plaid CD",
+      "official_name": "Plaid Bronze Standard 0.2% Interest CD",
+      "subtype": "cd",
+      "type": "depository"
+    },
+    {
+      "account_id": "EmGGPgMgarTWo9wWzJRdIR33mbz63Jij7Xbja",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 410,
+        "iso_currency_code": "USD",
+        "limit": 2000,
+        "unofficial_currency_code": null
+      },
+      "mask": "3333",
+      "name": "Plaid Credit Card",
+      "official_name": "Plaid Diamond 12.5% APR Interest Credit Card",
+      "subtype": "credit card",
+      "type": "credit"
+    },
+    {
+      "account_id": "Wjvvbe6eK4cjDNKjrJ9lS9xxV4q6xEUW8lgWJ",
+      "apy": 1.85,
+      "balances": {
+        "available": 43200,
+        "current": 43200,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "4444",
+      "name": "Plaid Money Market",
+      "official_name": "Plaid Platinum Standard 1.85% Interest Money Market",
+      "subtype": "money market",
+      "type": "depository"
+    },
+    {
+      "account_id": "AA88dv7vq9Fop9QoqERLSnoolRpqoBiWD1zWq",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 320.76,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "5555",
+      "name": "Plaid IRA",
+      "official_name": null,
+      "subtype": "ira",
+      "type": "investment"
+    },
+    {
+      "account_id": "G9vv7ELEjkUD1qRDoaByCBEEMzpxEgCWv1kWE",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 23631.9805,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "6666",
+      "name": "Plaid 401k",
+      "official_name": null,
+      "subtype": "401k",
+      "type": "investment"
+    },
+    {
+      "account_id": "nlaaN3L3BJun9Zrn3WmNtq55e8n45mf8R6v6z",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 65262,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "holder_category": "personal",
+      "mask": "7777",
+      "name": "Plaid Student Loan",
+      "official_name": null,
+      "subtype": "student",
+      "type": "loan"
+    },
+    {
+      "account_id": "bkvv59d98jiwkp7wxWvmsbaaeLwyanFGjV8Va",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 56302.06,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "8888",
+      "name": "Plaid Mortgage",
+      "official_name": null,
+      "subtype": "mortgage",
+      "type": "loan"
+    },
+    {
+      "account_id": "mRdd4B1Br9uPx8KPQV9mUZrrmqP4r9C7NL6L6",
+      "apy": null,
+      "balances": {
+        "available": 6009,
+        "current": 6009,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "9001",
+      "name": "Plaid HSA",
+      "official_name": "Plaid Cares Health Savings Account",
+      "subtype": "hsa",
+      "type": "depository"
+    },
+    {
+      "account_id": "yNLLoZmZAbFlRdzlxWkVUw443nL84lfrmyxyl",
+      "apy": null,
+      "balances": {
+        "available": 12060,
+        "current": 12060,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "9002",
+      "name": "Plaid Cash Management",
+      "official_name": "Plaid Growth Cash Management",
+      "subtype": "cash management",
+      "type": "depository"
+    },
+    {
+      "account_id": "91QQlg3gGwid5L1djRQ6t8rrV1KQrlfl1RjRw",
+      "apy": null,
+      "balances": {
+        "available": null,
+        "current": 23211.33,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "9003",
+      "name": "Plaid Auto Loan",
+      "official_name": null,
+      "subtype": "auto",
+      "type": "loan"
+    },
+    {
+      "account_id": "vdZZ17G7pRfLJ9RLzABaSQggzALJgatomWrWA",
+      "apy": null,
+      "balances": {
+        "available": 47647.5,
+        "current": 13500.5,
+        "iso_currency_code": "USD",
+        "limit": 61148,
+        "unofficial_currency_code": null
+      },
+      "mask": "9004",
+      "name": "Plaid Home Equity Line of Credit",
+      "official_name": null,
+      "subtype": "home equity",
+      "type": "loan"
+    },
+    {
+      "account_id": "RdvvE4m4R1fg4xPgb8lWTlKKEarMKJizyR8Rb",
+      "apy": null,
+      "balances": {
+        "available": 4980,
+        "current": 5020,
+        "iso_currency_code": "USD",
+        "limit": 10000,
+        "unofficial_currency_code": null
+      },
+      "holder_category": "business",
+      "mask": "9999",
+      "name": "Plaid Business Credit Card",
+      "official_name": "Plaid Platinum Small Business Credit Card",
+      "subtype": "credit card",
+      "type": "credit"
+    }
+  ],
+  "item": {
+    "available_products": [
+      "assets",
+      "auth",
+      "balance",
+      "cashflow_report",
+      "cra_base_report",
+      "cra_home_lending_voa",
+      "cra_income_complete",
+      "cra_income_insights",
+      "cra_monitoring",
+      "identity",
+      "identity_match",
+      "income_verification",
+      "investments",
+      "investments_auth",
+      "liabilities",
+      "liabilities_report",
+      "protect_linked_bank",
+      "protect_transactions",
+      "recurring_transactions",
+      "signal",
+      "statements",
+      "transactions_refresh",
+      "transfer"
+    ],
+    "billed_products": [
+      "transactions"
+    ],
+    "consent_expiration_time": null,
+    "error": null,
+    "institution_id": "ins_109508",
+    "institution_name": "First Platypus Bank",
+    "item_id": "1NddvDXDPwFbM9jbBlZKsJbbAkbk1acQEn9pM",
+    "products": [
+      "transactions"
+    ],
+    "update_type": "background",
+    "webhook": ""
+  },
+  "request_id": "3e44544d7601df8"
+}
