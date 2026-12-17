@@ -49,6 +49,20 @@ impl Account {
 mod tests {
     use super::*;
 
+    fn parse_balance_json() -> BalanceResponse {
+        let json = include_str!("../fixtures/balances.json");
+        parse_balances(json).expect("balances fixture should parse")
+    }
+    
+    fn parse_balance_edge_case_json() -> BalanceResponse {
+        let json = include_str!("../fixtures/balances_edge_cases.json");
+        parse_balances(json).expect("edge case fixture should parse.")
+    }
+
+    fn find_matching_account<'a>(account_name: &str, response: &'a BalanceResponse) -> &'a Account {
+        response.accounts.iter().find(|account| account.name == account_name).expect("fixture should have account name")
+    }
+
     #[test]
     fn test_from_dollar_to_cents(){
         let result = from_dollar_to_cents(111.96);
@@ -72,5 +86,31 @@ mod tests {
         assert_eq!(result, 7210)
     }
 
+    #[test]
+    fn test_relevant_balance_depository(){
+        let response = parse_balance_json();
+        let checking = find_matching_account("Plaid Checking", &response);
+        let type_of_account = checking.relevant_balance().expect("should return an account");
+
+        assert_eq!(type_of_account, 10000)
+    }
+
+    #[test]
+    fn test_relevant_balance_credit(){
+        let response = parse_balance_json();
+        let credit = find_matching_account("Plaid Business Credit Card", &response);
+        let type_of_account = credit.relevant_balance().expect("should return a valid credit account");
+
+        assert_eq!(type_of_account, 502000)
+    }
+
+    #[test]
+    fn test_relevant_balance_none(){
+        let response = parse_balance_edge_case_json();
+        let none = find_matching_account("Null Available Checking", &response);
+        let type_of_account = none.relevant_balance();
+
+        assert_eq!(type_of_account, None)
+    }
 
 }

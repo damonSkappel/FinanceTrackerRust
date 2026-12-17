@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {
+      "account_id": "edge_null_available",
+      "name": "Null Available Checking",
+      "mask": "9999",
+      "type": "depository",
+      "subtype": "checking",
+      "balances": {
+        "available": null,
+        "current": 250.75,
+        "iso_currency_code": "USD",
+        "limit": null
+      }
+    }
+  ]
+}

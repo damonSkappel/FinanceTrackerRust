@@ -5,4 +5,7 @@
 - Also after probably longer than needed, I waited got the project on GitHub. 
 
 - I also made the relevant_balances function that looks at the account type and if it is depository you should use the available, and if it is credit, use current. 
-- 
+
+12/17/2026
+
+- I finished tests that I started yesterday. These test cases of when an account is depository, credit, none. Tests the relevant balances function and makes sure that the relevant balances is returning the correct cents value from the correct type (available, current).
