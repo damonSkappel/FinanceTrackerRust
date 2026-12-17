@@ -1,28 +1,24 @@
 use serde::{Deserialize};
-
-
 #[derive(Deserialize, Debug)]
 pub struct  Account {
     account_id: String,
-    name: String,
+    pub name: String,
     mask: Option<String>,
     #[serde(rename = "type")]
     account_type: String,
     subtype: Option<String>,
     balances: Balances,
 }
-
 #[derive(Deserialize,Debug)]
 pub struct BalanceResponse {
-    accounts: Vec<Account>
+   pub accounts: Vec<Account>
 }
-
 #[derive(Deserialize, Debug)]
 pub struct Balances {
-    available: Option<f64>,
-    current: Option<f64>,
-    iso_currency_code: Option<String>,
-    limit: Option<f64>,
+    pub available: Option<f64>,
+    pub current: Option<f64>,
+    pub iso_currency_code: Option<String>,
+    pub limit: Option<f64>,
 }
 
 pub fn parse_balances(json: &str) -> Result<BalanceResponse, serde_json::Error> {
@@ -33,6 +29,20 @@ pub fn from_dollar_to_cents(dollars: f64) -> i64 {
     let multiplied = dollars * 100.0;
     multiplied.round() as i64
 }
+
+impl Account {
+    //will return the  balance that matters for this kind of account in cents, otherwise none.
+    //Like a checking/savings (depository) should use available, to see what kind of money
+    //you can spend. While a credit card (credit) should use current as money that counts against you.
+    pub fn relevant_balance(&self) -> Option<i64>{
+        match self.account_type.as_str() {
+            "depository" => self.balances.available,
+            "credit" => self.balances.current,
+            _ => None,
+        }.map(from_dollar_to_cents)
+    }
+}
+
 
 
 #[cfg(test)]

@@ -7,6 +7,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>>{
     let response: BalanceResponse = parse_balances(&contents)?;
 
     println!("{:#?}", response);
+    
+    for account in &response.accounts {
+        println!("{}: {:?}", account.name, account.relevant_balance());
+    }
 
     Ok(())
 }
