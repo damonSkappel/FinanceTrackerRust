@@ -6,6 +6,10 @@
 
 - I also made the relevant_balances function that looks at the account type and if it is depository you should use the available, and if it is credit, use current. 
 
+****
+
 12/17/2026
 
 - I finished tests that I started yesterday. These test cases of when an account is depository, credit, none. Tests the relevant balances function and makes sure that the relevant balances is returning the correct cents value from the correct type (available, current).
+- This should maybe go into features, but not rn. I made a function that takes in Vec of accounts and a for loop goes over them and used relevant_balance to either add the accounts total to 'total' or subtract it. Making tests next. 
+****

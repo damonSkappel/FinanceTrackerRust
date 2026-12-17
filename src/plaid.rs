@@ -43,6 +43,21 @@ impl Account {
     }
 }
 
+impl BalanceResponse {
+    pub fn real_balance(&self) -> i64{
+        let mut total = 0;
+        for account in &self.accounts {
+            let account_balance = account.relevant_balance().unwrap_or(0);
+            match account.account_type.as_str() {
+                "depository" => {total += account_balance},
+                "credit" => {total -= account_balance},
+                _ => {},
+            }
+        }
+        total
+    }
+}
+
 
 
 #[cfg(test)]
@@ -53,7 +68,7 @@ mod tests {
         let json = include_str!("../fixtures/balances.json");
         parse_balances(json).expect("balances fixture should parse")
     }
-    
+
     fn parse_balance_edge_case_json() -> BalanceResponse {
         let json = include_str!("../fixtures/balances_edge_cases.json");
         parse_balances(json).expect("edge case fixture should parse.")
